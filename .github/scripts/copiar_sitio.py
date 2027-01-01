@@ -39,19 +39,19 @@ BASE = re.compile(r"""<base\s+href=["']([^"']+)["']""", re.I)
 
 
 def descargar(ruta):
-    """Devuelve (estado, tipo, contenido); reintenta los fallos pasajeros."""
+    """Devuelve (estado, tipo, contenido, url final); reintenta los fallos pasajeros."""
     for intento in range(4):
         try:
             pedido = urllib.request.Request(ORIGEN + ruta, headers={"User-Agent": "copia-github-pages"})
             with urllib.request.urlopen(pedido, timeout=60) as r:
-                return r.status, r.headers.get_content_type(), r.read()
+                return r.status, r.headers.get_content_type(), r.read(), r.geturl()
         except urllib.error.HTTPError as e:
             if e.code < 500 and e.code != 429:
-                return e.code, e.headers.get_content_type(), e.read()
+                return e.code, e.headers.get_content_type(), e.read(), e.geturl()
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             pass
         time.sleep(2 ** intento)
-    return 0, "", b""
+    return 0, "", b"", ""
 
 
 def enlaces(ruta, tipo, texto):
@@ -101,13 +101,18 @@ def main():
         while pendientes:
             lote, pendientes = pendientes, {}
             vistos |= set(lote)
-            for (ruta, seguro), (estado, tipo, datos) in zip(lote.items(), grupo.map(descargar, lote)):
+            for (ruta, seguro), (estado, tipo, datos, final) in zip(lote.items(), grupo.map(descargar, lote)):
                 if ruta == "/404":
                     if tipo == "text/html" and datos:
                         paginas[ruta] = (tipo, datos)
                 elif estado != 200:
                     if seguro or estado == 0:
                         rotos.append(f"{ruta} ({estado or 'sin respuesta'})")
+                    continue
+                elif final and (urlsplit(final).path or "/") != ruta:
+                    # Vercel redirige /x/ y /x.html a /x: se guarda solo la dirección definitiva.
+                    if final.startswith(ORIGEN + "/") and urlsplit(final).path not in vistos:
+                        pendientes[urlsplit(final).path] = True
                     continue
                 else:
                     paginas[ruta] = (tipo, datos)
