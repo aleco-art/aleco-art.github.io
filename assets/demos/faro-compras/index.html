@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faro Compras · Catálogos comparables</title>
+  <meta name="description" content="Caso de captación de datos: tres catálogos ficticios, comparación por unidad y trazabilidad hasta la fuente.">
+  <meta name="robots" content="noindex">
+  <base href="/assets/demos/faro-compras/">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#catalogo" aria-label="Faro Compras, catálogo"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>faro<span class="brand-sub">COMPRAS</span></span></a>
+    <p class="nav-label">ESPACIO DE COMPRAS</p>
+    <nav aria-label="Secciones de la demo">
+      <button class="nav-button active" data-view="catalogo" aria-current="page"><span aria-hidden="true">▦</span>Comparar catálogo</button>
+      <button class="nav-button" data-view="cambios"><span aria-hidden="true">↗</span>Cambios detectados<span class="nav-count">12</span></button>
+      <button class="nav-button" data-view="fuentes"><span aria-hidden="true">≋</span>Fuentes y calidad</button>
+      <button class="nav-button" data-view="caso"><span aria-hidden="true">◈</span>El caso</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="tiny-label">CASO DE PORTAFOLIO / 02</span><p>Captar, comprobar<br>y comparar.</p><span class="muted small">Desarrollado por Aleko<br>Eon Labs</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="breadcrumb">Operaciones <span>/</span> <strong>Inteligencia de compras</strong></span><span class="demo-pill"><span></span>DEMO · DATOS FICTICIOS</span></header>
+    <main id="main" tabindex="-1">
+      <div class="page-heading"><div><p class="eyebrow" id="eyebrow">CATÁLOGO CONSOLIDADO</p><h1 id="title">Una referencia. Tres proveedores.</h1><p id="intro" class="lede">Compara el precio por unidad y comprueba de dónde sale cada oferta.</p></div><div class="capture-control"><label for="capture">VERSIÓN DEL ESCENARIO</label><select id="capture"><option value="1">Captura B · segunda versión</option><option value="0">Captura A · primera versión</option></select><small>Dos versiones ficticias, captadas por HTTP.</small></div></div>
+      <div id="screen"></div>
+      <footer class="workspace-footer"><span>Faro Compras es una empresa ficticia. Precios en USD, sin impuestos.</span><a href="downloads/faro-caso-completo.zip" download class="package-link">Descargar caso y código ↗</a></footer>
+    </main>
+  </div>
+</div>
+<dialog id="product-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><p class="eyebrow">TRAZABILIDAD DE LA REFERENCIA</p><button id="close-dialog" class="icon-button" aria-label="Cerrar detalle">×</button></div><div id="dialog-content"></div></dialog>
+<noscript><p class="noscript">Activa JavaScript para explorar el catálogo. También puedes descargar los datos JSON, SQLite y el caso completo desde la ficha del portafolio.</p></noscript>
+</body></html>

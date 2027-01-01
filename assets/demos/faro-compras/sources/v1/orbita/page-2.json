@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "supplier": "Órbita Distribución",
+  "results": [
+    {
+      "offerId": "OR-011",
+      "manufacturerRef": "FAR-011",
+      "description": "Línea profesional / Perforadora · 20 hojas",
+      "pricing": {
+        "amount": "108.24",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-012",
+      "manufacturerRef": "FAR-012",
+      "description": "Línea profesional / Tijera de oficina · 21 cm",
+      "pricing": {
+        "amount": "48.38",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-013",
+      "manufacturerRef": "FAR-013",
+      "description": "Línea profesional / Regla de aluminio · 30 cm",
+      "pricing": {
+        "amount": "11.13",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "unidad"
+      },
+      "availability": "out_of_stock"
+    },
+    {
+      "offerId": "OR-014",
+      "manufacturerRef": "FAR-014",
+      "description": "Línea profesional / Organizador de escritorio",
+      "pricing": {
+        "amount": "115.34",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-015",
+      "manufacturerRef": "FAR-015",
+      "description": "Línea profesional / Bandeja A4 apilable",
+      "pricing": {
+        "amount": "68.64",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-016",
+      "manufacturerRef": "FAR-016",
+      "description": "Línea profesional / Calculadora · 12 dígitos",
+      "pricing": {
+        "amount": "70.00",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-017",
+      "manufacturerRef": "FAR-017",
+      "description": "Línea profesional / Cinta de embalaje · 48 mm × 100 m",
+      "pricing": {
+        "amount": "9.54",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "rollo"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-018",
+      "manufacturerRef": "FAR-018",
+      "description": "Línea profesional / Cinta de papel · 24 mm × 50 m",
+      "pricing": {
+        "amount": "12.69",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "rollo"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-019",
+      "manufacturerRef": "FAR-019",
+      "description": "Línea profesional / Film estirable · 50 cm × 200 m",
+      "pricing": {
+        "amount": "51.70",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "rollo"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-020",
+      "manufacturerRef": "FAR-020",
+      "description": "Línea profesional / Papel kraft · 60 cm × 50 m",
+      "pricing": {
+        "amount": "44.24",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "rollo"
+      },
+      "availability": "available"
+    }
+  ],
+  "pagination": {
+    "total": 27,
+    "next": "page-3.json"
+  }
+}

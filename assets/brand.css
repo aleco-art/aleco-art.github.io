@@ -1,0 +1,125 @@
+@font-face {font-family:'Eon Bitcrushed';src:url('/assets/fonts/eon-bitcrushed.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+@font-face {font-family:'Eon Angular Text';src:url('/assets/fonts/iceberg-latin.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+/* Black arcade theme. Shared by the home, archive and case pages. */
+:root, :root[data-theme="dark"], :root[data-theme="light"] {
+  color-scheme: dark;
+  --bg:#000; --surface:#0d100f; --ink:#f1f4ee; --muted:#a8b5ad; --line:#2a332e;
+  --accent:#a4efb9; --accent-soft:#12251a; --deep:#050706; --deep-ink:#f1f4ee;
+  --deep-muted:#a8b5ad; --deep-line:#2a332e; --pitch:#000; --ice:#f1f4ee;
+  --blue:#a4efb9; --blue-light:#a4efb9; --blue-hover:#c0ffd2; --metal:#63776a;
+  --navy-metal:#a4efb9; --navy-metal-hover:#c0ffd2; --navy-edge:#a4efb9; --accent-metal:#a4efb9;
+  --metal-surface:#101713; --portfolio-dark:#000; --portfolio-light:#f1f4ee; --portfolio-muted:#a8b5ad;
+  --body:'Eon Angular Text',sans-serif; --mono:'Eon Angular Text',monospace; --display:'Eon Bitcrushed','Eon Angular Text',sans-serif;
+}
+body {font-size:18px;line-height:1.6;}
+::selection {background:#a4efb9;color:#000;}
+.top {background:#000000ed;backdrop-filter:blur(12px);}
+.top .wrap {min-height:82px;gap:24px;}
+.brand {align-items:center;gap:16px;}
+.wordmark {font:400 26px/1.1 var(--display);gap:10px;letter-spacing:-.02em;}
+.wordmark span {font-weight:400;color:var(--ink);}
+.scientist-logo {width:48px;height:48px;image-rendering:pixelated;flex:none;}
+.brand small {font:400 14px var(--body);color:var(--accent);}
+.nav {font-size:16px;gap:24px;}
+.lang {font:400 14px var(--body);}
+.lang a {display:grid;place-items:center;min-width:44px;min-height:44px;}
+.nav a:hover,.lang a[aria-current="true"],.text-link,.link {color:var(--accent);}
+h1,h2,h3,.portfolio-home h1,.portfolio-home h2,.portfolio-home h3,.portfolio-home h4 {font-family:var(--display);font-weight:400;letter-spacing:-.04em;}
+.portfolio-home h2 {font-size:clamp(34px,3.4vw,48px);line-height:1.15;}
+.portfolio-home h3 {font-size:clamp(24px,2.2vw,30px);line-height:1.2;}
+.eyebrow,.label {font-family:var(--body);font-size:12px;letter-spacing:.1em;}
+.intro-section {padding-top:56px;}
+.intro-grid {grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;min-height:0;padding-bottom:48px;}
+.intro-copy h1 {font-size:clamp(54px,5.2vw,76px);line-height:1.04;letter-spacing:-.035em;max-width:18ch;text-wrap:balance;}
+.intro-copy h1 em {background:none;color:var(--accent);font-style:normal;}
+.intro-lede {font-size:20px;line-height:1.6;margin-top:24px;}
+.hero-note {font-size:13px;}
+.btn,.portfolio-home .btn {border-radius:0;min-height:48px;font-size:16px;padding-inline:20px;white-space:normal;text-align:center;}
+.btn-solid,.home-form .btn {background:var(--accent);color:#07110a;border-color:var(--accent);box-shadow:4px 4px 0 #315440;}
+.btn-solid:hover,.home-form .btn:hover {background:#c0ffd2;color:#07110a;border-color:#c0ffd2;box-shadow:2px 2px 0 #315440;}
+.hero-profiles a {border-radius:0;font-size:15px;background:#080c09;}
+.hero-profiles a:hover {background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.hero-profiles .cv-download {background:#101713;}
+.discipline-strip a {font-size:16px;}
+.discipline-strip span {font-size:12px;color:var(--accent);}
+.home-heading>p,.cap-copy>p:not(.eyebrow),.about-copy>p {font-size:18px;line-height:1.6;}
+.cap-tab {font-family:var(--body);font-size:17px;}
+.cap-tab>span {font-size:12px;}
+.cap-tab[aria-selected="true"] {color:var(--accent);border-color:var(--accent);background:var(--accent-soft);}
+.cap-copy h3 {font-size:30px;line-height:1.2;}
+.cap-copy li,.cap-deliverables button,.delivery-caption p,.work-body p,.side-project-copy p {font-size:18px;}
+.cap-copy li::before,.evidence-flow span,.method-card .eyebrow {color:var(--accent);}
+.work-visual.sand,.work-visual.mint,.work-visual.blue,.work-visual.lilac,.product-stage,.pedestal {background:var(--metal-surface);}
+.work-visual,.work-card,.side-project,.evidence-card,.cap-proof,.method-card,.delivery-player {border-radius:0;}
+.chip {border-radius:0;font-family:var(--body);font-size:15px;}
+.chip[aria-pressed="true"] {background:var(--accent);color:#07110a;}
+.work-demo-cta{margin:24px 0 28px}.work-demo-cta .btn{min-height:48px;gap:10px}.work-demo-cta .btn svg{width:18px;height:18px}
+.direct-demo{margin:22px 0}.direct-demo .btn,.demo .btn,.side-project-copy .btn{min-height:48px;gap:10px}.demo-availability{font-size:16px;color:var(--muted);line-height:1.6;margin:20px 0}.work-demo-cta button{font:inherit;cursor:pointer}.side-project-copy .btn{margin-top:20px}.direct-demo .btn svg{width:18px;height:18px}
+.film-section,.contact-section {background:#050706;color:var(--ink);}
+.film-grid .btn {border-color:var(--accent);color:var(--ink);}
+.film-grid .btn:hover {background:var(--accent);color:#000;}
+.home-form input,.home-form select,.home-form textarea {background:#0d100f;border-color:#53655b;border-radius:0;color:var(--ink);font-size:16px;}
+.home-form label {color:var(--ink);font-size:14px;}
+.home-form textarea::placeholder {color:var(--muted);}
+.contact-email {border-color:var(--accent);}
+.reading-progress {background:var(--accent);opacity:1;}
+.portfolio-home :focus-visible {outline:2px solid var(--accent);outline-offset:4px;}
+.tetris {--game-edge:#36463c;background:#090d0a;border:1px solid var(--game-edge);padding:22px;box-shadow:6px 6px 0 #18241c;min-width:0;scroll-margin-top:100px;}
+.tetris-header {display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px;}
+.portfolio-home .tetris-header h2 {font:400 23px/1.2 var(--display);letter-spacing:.03em;color:var(--ink);white-space:nowrap;}
+.tetris-tag {font-size:11px;color:var(--accent);letter-spacing:.06em;white-space:nowrap;}
+.tetris-layout {display:grid;grid-template-columns:minmax(0,240px) minmax(70px,1fr);gap:24px;justify-content:center;}
+.tetris-screen {position:relative;border:1px solid #36463c;align-self:start;}
+.tetris-board {display:block;width:100%;height:auto;aspect-ratio:10/18;image-rendering:pixelated;touch-action:pan-y;}
+.tetris-overlay {position:absolute;inset:0;background:#000b;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;text-align:center;gap:20px;}
+.tetris-overlay-label {font-size:11px;letter-spacing:.12em;color:var(--accent);}
+.tetris-message {font:400 28px/1.15 var(--display);max-width:12ch;}
+.tetris button {font:400 16px/1 var(--body);min-height:44px;border:1px solid #506458;border-radius:0;background:#142019;color:var(--ink);cursor:pointer;touch-action:manipulation;}
+.tetris button:hover:not(:disabled) {background:#263c2e;border-color:var(--accent);}
+.tetris button:active:not(:disabled) {transform:translateY(1px);}
+.tetris button:disabled {opacity:.4;cursor:default;}
+.tetris .tetris-start {background:var(--accent);border-color:var(--accent);color:#000;padding:0 24px;box-shadow:3px 3px 0 #37523e;}
+.tetris .tetris-start:hover {background:#c0ffd2;color:#000;}
+.tetris-sidebar {display:flex;flex-direction:column;gap:15px;min-width:0;}
+.tetris-sidebar>div>span {display:block;color:var(--muted);font-size:12px;line-height:1.2;}
+.tetris-sidebar strong {display:block;color:var(--ink);font:400 24px/1.25 var(--display);margin-top:6px;font-variant-numeric:tabular-nums;}
+.tetris-sidebar [data-score],.tetris-sidebar [data-best] {color:var(--accent);}
+.tetris-next {display:block;width:80px;max-width:100%;height:auto;image-rendering:pixelated;}
+.tetris-best {margin-top:auto;}
+.tetris-sidebar button {width:100%;}
+.tetris-controls {display:grid;grid-template-columns:repeat(4,1fr) 1.6fr;gap:8px;margin-top:20px;}
+.tetris-help {font-size:12px;line-height:1.5;color:var(--muted);margin:14px 0 0;text-align:center;}
+.sr-only {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+@media(max-width:1000px){.intro-grid{gap:28px}.tetris{padding:18px}.tetris-layout{gap:16px}.tetris-header{flex-wrap:wrap;gap:8px}.tetris-sidebar{gap:10px}.nav{gap:18px}.brand small{display:none}.intro-copy h1{font-size:62px}}
+@media(max-width:800px){.intro-grid{grid-template-columns:1fr;gap:40px}.intro-copy h1{font-size:clamp(52px,8vw,70px);max-width:19ch}.tetris{width:min(100%,440px);justify-self:center}.tetris-layout{grid-template-columns:minmax(0,240px) minmax(80px,1fr)}.tetris-sidebar{gap:15px}.intro-section{padding-top:36px}.top .wrap{min-height:76px;gap:12px}.wordmark{font-size:24px}.scientist-logo{width:40px;height:40px}.brand{gap:8px}.home-heading{gap:20px}.portfolio-home h2{font-size:36px}.menu-toggle{font-family:var(--body);font-size:14px;border-radius:0}}
+@media(max-width:440px){.intro-copy h1{font-size:52px;line-height:1.06;max-width:15ch}.intro-lede{font-size:18px}.intro-copy .actions{display:grid;grid-template-columns:1fr}.hero-profiles{gap:8px}.hero-profiles a{padding-inline:12px;font-size:14px}.tetris{padding:16px;box-shadow:4px 4px 0 #18241c}.tetris-layout{gap:14px;grid-template-columns:minmax(0,1fr) 76px}.tetris-sidebar{gap:10px}.tetris-sidebar strong{font-size:22px}.tetris-sidebar>div>span{font-size:12px}.tetris-tag{font-size:10px}.portfolio-home .tetris-header h2{font-size:20px}.tetris-controls{gap:6px}.tetris-help{font-size:11px}.tetris-message{font-size:26px}.lang a{min-width:34px}.wordmark{gap:6px;font-size:22px}.work-demo-cta .btn{width:100%}.portfolio-home h2{font-size:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tetris button{transition:none}}
+
+/* Puente project mark: pixel bridge with the two connected agents. */
+.work-topline h3:has(.work-project-icon){display:flex;align-items:center;gap:12px}
+.work-project-icon{width:64px;height:36px;object-fit:contain;flex-shrink:0;image-rendering:pixelated}
+
+/* Keep touch input inside the game while leaving the rest of the page scrollable. */
+.tetris[data-status="playing"] .tetris-board{touch-action:none}
+.tetris-board,.tetris-controls button{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tetris-controls button{touch-action:none}
+.tetris-controls button.is-held{background:#31543c;border-color:var(--accent);transform:translateY(1px)}
+.tetris-session-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.tetris-touch-help{display:none}
+@media(pointer:coarse){.tetris-keyboard-help{display:none}.tetris-touch-help{display:inline}}
+@media(max-width:600px){
+  .tetris{padding:14px;box-sizing:border-box}
+  .tetris-header{padding-bottom:12px;margin-bottom:14px}
+  .tetris-layout{grid-template-columns:minmax(0,1fr) 76px;gap:12px;align-items:start}
+  .tetris-screen{width:100%;max-width:calc((100svh - 300px)*.5556);justify-self:center}
+  .tetris-sidebar{gap:9px}
+  .tetris-sidebar strong{font-size:20px;margin-top:3px}
+  .tetris-next{width:68px}
+  .tetris-controls{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+  .tetris-controls button{min-width:0;min-height:54px;font-size:24px}
+  .tetris-controls [data-action="drop"]{grid-column:2/4;font-size:18px;background:var(--accent);color:#07110a;border-color:var(--accent)}
+  .tetris-controls [data-action="drop"]:hover{background:#c0ffd2;color:#07110a}
+  .tetris-session-controls{margin-top:12px}
+  .tetris-session-controls button{min-height:44px}
+  .tetris-help{margin-top:12px;font-size:12px;line-height:1.5}
+}

@@ -1,0 +1,2033 @@
+{
+  "meta": {
+    "synthetic": true,
+    "seed": 20261113,
+    "title": "Detección de anomalías transaccionales mediante análisis de grafos temporales",
+    "currency": "USD",
+    "startTime": "2026-11-13T09:00:00-05:00",
+    "durationMinutes": 180,
+    "description": "Datos sintéticos de una plataforma ficticia. Generador propio, sin calibración con datos bancarios reales.",
+    "generatorVersion": "1.0.0",
+    "labelUnit": "transaction",
+    "populationClaim": false
+  },
+  "accounts": [
+    {
+      "id": "A001",
+      "name": "Cuenta Alba",
+      "kind": "person",
+      "x": 90,
+      "y": 85,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A002",
+      "name": "Cuenta Brisa",
+      "kind": "person",
+      "x": 230,
+      "y": 58,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A003",
+      "name": "Cuenta Coral",
+      "kind": "person",
+      "x": 380,
+      "y": 72,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A004",
+      "name": "Cuenta Duna",
+      "kind": "person",
+      "x": 85,
+      "y": 225,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A005",
+      "name": "Cuenta Estela",
+      "kind": "person",
+      "x": 230,
+      "y": 205,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A006",
+      "name": "Cuenta Faro",
+      "kind": "person",
+      "x": 90,
+      "y": 380,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A007",
+      "name": "Cuenta Greda",
+      "kind": "person",
+      "x": 230,
+      "y": 420,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A008",
+      "name": "Cuenta Hiedra",
+      "kind": "person",
+      "x": 385,
+      "y": 440,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A009",
+      "name": "Café Arena",
+      "kind": "merchant",
+      "x": 390,
+      "y": 190,
+      "initialBalanceCents": 5000000,
+      "description": "Comercio ficticio de la red de pagos."
+    },
+    {
+      "id": "A010",
+      "name": "Mercado Loma",
+      "kind": "merchant",
+      "x": 380,
+      "y": 320,
+      "initialBalanceCents": 5000000,
+      "description": "Comercio ficticio: cobra a clientes y paga a dos proveedores. Su actividad puede generar una falsa alerta."
+    },
+    {
+      "id": "A011",
+      "name": "Taller Marea",
+      "kind": "merchant",
+      "x": 520,
+      "y": 235,
+      "initialBalanceCents": 5000000,
+      "description": "Comercio ficticio de la red de pagos."
+    },
+    {
+      "id": "A012",
+      "name": "Librería Nube",
+      "kind": "merchant",
+      "x": 525,
+      "y": 390,
+      "initialBalanceCents": 5000000,
+      "description": "Comercio ficticio de la red de pagos."
+    },
+    {
+      "id": "A013",
+      "name": "Distribuidora Olmo",
+      "kind": "business",
+      "x": 690,
+      "y": 90,
+      "initialBalanceCents": 5000000,
+      "description": "Empresa ficticia que recibe cobros y realiza pagos."
+    },
+    {
+      "id": "A014",
+      "name": "Servicios Prado",
+      "kind": "business",
+      "x": 820,
+      "y": 190,
+      "initialBalanceCents": 5000000,
+      "description": "Empresa ficticia que recibe cobros y realiza pagos."
+    },
+    {
+      "id": "A015",
+      "name": "Logística Ronda",
+      "kind": "business",
+      "x": 815,
+      "y": 340,
+      "initialBalanceCents": 5000000,
+      "description": "Empresa ficticia que recibe cobros y realiza pagos."
+    },
+    {
+      "id": "A016",
+      "name": "Cuenta Senda",
+      "kind": "person",
+      "x": 570,
+      "y": 65,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A017",
+      "name": "Cuenta Tilo",
+      "kind": "person",
+      "x": 685,
+      "y": 235,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A018",
+      "name": "Cuenta Umbral",
+      "kind": "person",
+      "x": 650,
+      "y": 440,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A019",
+      "name": "Cuenta Vela",
+      "kind": "person",
+      "x": 800,
+      "y": 450,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A020",
+      "name": "Cuenta Yedra",
+      "kind": "person",
+      "x": 520,
+      "y": 495,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A021",
+      "name": "Cuenta Zafiro",
+      "kind": "person",
+      "x": 230,
+      "y": 500,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A022",
+      "name": "Gestión Ámbar",
+      "kind": "business",
+      "x": 705,
+      "y": 340,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A023",
+      "name": "Cuenta Brezo",
+      "kind": "person",
+      "x": 810,
+      "y": 60,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    },
+    {
+      "id": "A024",
+      "name": "Cuenta Cedro",
+      "kind": "person",
+      "x": 415,
+      "y": 505,
+      "initialBalanceCents": 5000000,
+      "description": "Cuenta ficticia del experimento; su nombre no interviene en la detección."
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TX0001",
+      "minute": 0,
+      "from": "A001",
+      "to": "A009",
+      "amountCents": 2850,
+      "description": "Compra sintética en cafetería"
+    },
+    {
+      "id": "TX0002",
+      "minute": 2.38,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 43258,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0003",
+      "minute": 2.86,
+      "from": "A005",
+      "to": "A012",
+      "amountCents": 4079,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0004",
+      "minute": 3.32,
+      "from": "A007",
+      "to": "A011",
+      "amountCents": 49102,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0005",
+      "minute": 3.35,
+      "from": "A004",
+      "to": "A012",
+      "amountCents": 14730,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0006",
+      "minute": 3.77,
+      "from": "A005",
+      "to": "A009",
+      "amountCents": 59624,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0007",
+      "minute": 4.5,
+      "from": "A006",
+      "to": "A012",
+      "amountCents": 19549,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0008",
+      "minute": 8,
+      "from": "A016",
+      "to": "A017",
+      "amountCents": 120000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0009",
+      "minute": 9.22,
+      "from": "A015",
+      "to": "A006",
+      "amountCents": 83110,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0010",
+      "minute": 10,
+      "from": "A017",
+      "to": "A018",
+      "amountCents": 118000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0011",
+      "minute": 10.01,
+      "from": "A006",
+      "to": "A009",
+      "amountCents": 42295,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0012",
+      "minute": 11.7,
+      "from": "A005",
+      "to": "A011",
+      "amountCents": 11154,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0013",
+      "minute": 12,
+      "from": "A018",
+      "to": "A016",
+      "amountCents": 116000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0014",
+      "minute": 13.82,
+      "from": "A004",
+      "to": "A012",
+      "amountCents": 10508,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0015",
+      "minute": 15.01,
+      "from": "A003",
+      "to": "A009",
+      "amountCents": 46016,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0016",
+      "minute": 15.19,
+      "from": "A002",
+      "to": "A011",
+      "amountCents": 6091,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0017",
+      "minute": 16.05,
+      "from": "A006",
+      "to": "A012",
+      "amountCents": 31401,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0018",
+      "minute": 17.11,
+      "from": "A008",
+      "to": "A012",
+      "amountCents": 20378,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0019",
+      "minute": 18,
+      "from": "A013",
+      "to": "A014",
+      "amountCents": 920000,
+      "description": "Liquidación sintética entre empresas"
+    },
+    {
+      "id": "TX0020",
+      "minute": 20.65,
+      "from": "A004",
+      "to": "A009",
+      "amountCents": 40939,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0021",
+      "minute": 21.31,
+      "from": "A006",
+      "to": "A009",
+      "amountCents": 67448,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0022",
+      "minute": 21.83,
+      "from": "A013",
+      "to": "A006",
+      "amountCents": 37730,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0023",
+      "minute": 22.02,
+      "from": "A009",
+      "to": "A014",
+      "amountCents": 151412,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0024",
+      "minute": 23.56,
+      "from": "A008",
+      "to": "A011",
+      "amountCents": 46682,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0025",
+      "minute": 23.69,
+      "from": "A006",
+      "to": "A012",
+      "amountCents": 51857,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0026",
+      "minute": 27.09,
+      "from": "A011",
+      "to": "A015",
+      "amountCents": 63854,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0027",
+      "minute": 27.26,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 62075,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0028",
+      "minute": 27.43,
+      "from": "A006",
+      "to": "A012",
+      "amountCents": 53919,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0029",
+      "minute": 27.86,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 135561,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0030",
+      "minute": 29,
+      "from": "A019",
+      "to": "A022",
+      "amountCents": 110000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0031",
+      "minute": 31,
+      "from": "A020",
+      "to": "A022",
+      "amountCents": 120000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0032",
+      "minute": 31.07,
+      "from": "A007",
+      "to": "A009",
+      "amountCents": 54517,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0033",
+      "minute": 31.97,
+      "from": "A005",
+      "to": "A011",
+      "amountCents": 5535,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0034",
+      "minute": 33,
+      "from": "A021",
+      "to": "A022",
+      "amountCents": 105000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0035",
+      "minute": 33.07,
+      "from": "A005",
+      "to": "A011",
+      "amountCents": 30162,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0036",
+      "minute": 33.9,
+      "from": "A006",
+      "to": "A011",
+      "amountCents": 8117,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0037",
+      "minute": 33.99,
+      "from": "A005",
+      "to": "A011",
+      "amountCents": 28030,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0038",
+      "minute": 35,
+      "from": "A022",
+      "to": "A023",
+      "amountCents": 160000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0039",
+      "minute": 35.14,
+      "from": "A012",
+      "to": "A015",
+      "amountCents": 46449,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0040",
+      "minute": 36,
+      "from": "A022",
+      "to": "A024",
+      "amountCents": 165000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0041",
+      "minute": 37.36,
+      "from": "A012",
+      "to": "A013",
+      "amountCents": 38136,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0042",
+      "minute": 37.75,
+      "from": "A002",
+      "to": "A012",
+      "amountCents": 46000,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0043",
+      "minute": 39.7,
+      "from": "A006",
+      "to": "A009",
+      "amountCents": 69156,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0044",
+      "minute": 40.97,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 35869,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0045",
+      "minute": 41.12,
+      "from": "A005",
+      "to": "A012",
+      "amountCents": 12302,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0046",
+      "minute": 41.71,
+      "from": "A004",
+      "to": "A011",
+      "amountCents": 45582,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0047",
+      "minute": 43.42,
+      "from": "A004",
+      "to": "A012",
+      "amountCents": 6795,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0048",
+      "minute": 43.52,
+      "from": "A004",
+      "to": "A012",
+      "amountCents": 50808,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0049",
+      "minute": 44,
+      "from": "A001",
+      "to": "A010",
+      "amountCents": 90000,
+      "description": "Cobro o pago sintético de Mercado Loma"
+    },
+    {
+      "id": "TX0050",
+      "minute": 44.34,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 20040,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0051",
+      "minute": 45,
+      "from": "A002",
+      "to": "A010",
+      "amountCents": 95000,
+      "description": "Cobro o pago sintético de Mercado Loma"
+    },
+    {
+      "id": "TX0052",
+      "minute": 45.19,
+      "from": "A001",
+      "to": "A011",
+      "amountCents": 46428,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0053",
+      "minute": 46,
+      "from": "A003",
+      "to": "A010",
+      "amountCents": 100000,
+      "description": "Cobro o pago sintético de Mercado Loma"
+    },
+    {
+      "id": "TX0054",
+      "minute": 46.08,
+      "from": "A012",
+      "to": "A015",
+      "amountCents": 79357,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0055",
+      "minute": 46.08,
+      "from": "A014",
+      "to": "A005",
+      "amountCents": 38643,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0056",
+      "minute": 46.38,
+      "from": "A008",
+      "to": "A011",
+      "amountCents": 12646,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0057",
+      "minute": 47.5,
+      "from": "A010",
+      "to": "A013",
+      "amountCents": 140000,
+      "description": "Cobro o pago sintético de Mercado Loma"
+    },
+    {
+      "id": "TX0058",
+      "minute": 48.07,
+      "from": "A002",
+      "to": "A011",
+      "amountCents": 53728,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0059",
+      "minute": 48.95,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 125419,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0060",
+      "minute": 49,
+      "from": "A010",
+      "to": "A014",
+      "amountCents": 140000,
+      "description": "Cobro o pago sintético de Mercado Loma"
+    },
+    {
+      "id": "TX0061",
+      "minute": 52.52,
+      "from": "A011",
+      "to": "A013",
+      "amountCents": 20958,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0062",
+      "minute": 54,
+      "from": "A014",
+      "to": "A015",
+      "amountCents": 680000,
+      "description": "Liquidación sintética entre empresas"
+    },
+    {
+      "id": "TX0063",
+      "minute": 58.67,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 22354,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0064",
+      "minute": 58.8,
+      "from": "A007",
+      "to": "A012",
+      "amountCents": 39273,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0065",
+      "minute": 59.66,
+      "from": "A003",
+      "to": "A009",
+      "amountCents": 16679,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0066",
+      "minute": 62,
+      "from": "A016",
+      "to": "A019",
+      "amountCents": 610000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0067",
+      "minute": 62.41,
+      "from": "A009",
+      "to": "A013",
+      "amountCents": 185142,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0068",
+      "minute": 66,
+      "from": "A019",
+      "to": "A023",
+      "amountCents": 605000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0069",
+      "minute": 69.56,
+      "from": "A012",
+      "to": "A013",
+      "amountCents": 182019,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0070",
+      "minute": 70,
+      "from": "A023",
+      "to": "A018",
+      "amountCents": 600000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0071",
+      "minute": 73.7,
+      "from": "A009",
+      "to": "A014",
+      "amountCents": 134408,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0072",
+      "minute": 74,
+      "from": "A018",
+      "to": "A016",
+      "amountCents": 595000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0073",
+      "minute": 74.01,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 22864,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0074",
+      "minute": 79.37,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 14325,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0075",
+      "minute": 85.72,
+      "from": "A005",
+      "to": "A011",
+      "amountCents": 29786,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0076",
+      "minute": 86.26,
+      "from": "A002",
+      "to": "A011",
+      "amountCents": 42698,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0077",
+      "minute": 87,
+      "from": "A015",
+      "to": "A013",
+      "amountCents": 750000,
+      "description": "Liquidación sintética entre empresas"
+    },
+    {
+      "id": "TX0078",
+      "minute": 88.21,
+      "from": "A011",
+      "to": "A013",
+      "amountCents": 127196,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0079",
+      "minute": 89.76,
+      "from": "A005",
+      "to": "A009",
+      "amountCents": 41677,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0080",
+      "minute": 93.55,
+      "from": "A002",
+      "to": "A012",
+      "amountCents": 7025,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0081",
+      "minute": 94.58,
+      "from": "A014",
+      "to": "A007",
+      "amountCents": 31164,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0082",
+      "minute": 97.39,
+      "from": "A007",
+      "to": "A009",
+      "amountCents": 69138,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0083",
+      "minute": 98.05,
+      "from": "A011",
+      "to": "A015",
+      "amountCents": 126089,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0084",
+      "minute": 100,
+      "from": "A017",
+      "to": "A020",
+      "amountCents": 140000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0085",
+      "minute": 101.63,
+      "from": "A004",
+      "to": "A011",
+      "amountCents": 7454,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0086",
+      "minute": 103.67,
+      "from": "A004",
+      "to": "A011",
+      "amountCents": 58054,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0087",
+      "minute": 104.02,
+      "from": "A012",
+      "to": "A013",
+      "amountCents": 107823,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0088",
+      "minute": 105.02,
+      "from": "A007",
+      "to": "A011",
+      "amountCents": 14792,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0089",
+      "minute": 105.25,
+      "from": "A012",
+      "to": "A013",
+      "amountCents": 18272,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0090",
+      "minute": 106.98,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 39187,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0091",
+      "minute": 108.1,
+      "from": "A012",
+      "to": "A013",
+      "amountCents": 27020,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0092",
+      "minute": 111.41,
+      "from": "A011",
+      "to": "A015",
+      "amountCents": 193756,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0093",
+      "minute": 111.73,
+      "from": "A009",
+      "to": "A015",
+      "amountCents": 174256,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0094",
+      "minute": 116.46,
+      "from": "A009",
+      "to": "A014",
+      "amountCents": 57470,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0095",
+      "minute": 116.86,
+      "from": "A007",
+      "to": "A009",
+      "amountCents": 24657,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0096",
+      "minute": 117.43,
+      "from": "A005",
+      "to": "A011",
+      "amountCents": 14055,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0097",
+      "minute": 117.67,
+      "from": "A006",
+      "to": "A009",
+      "amountCents": 8473,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0098",
+      "minute": 118,
+      "from": "A013",
+      "to": "A014",
+      "amountCents": 610000,
+      "description": "Liquidación sintética entre empresas"
+    },
+    {
+      "id": "TX0099",
+      "minute": 120.09,
+      "from": "A007",
+      "to": "A012",
+      "amountCents": 39910,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0100",
+      "minute": 122.71,
+      "from": "A007",
+      "to": "A009",
+      "amountCents": 41430,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0101",
+      "minute": 125,
+      "from": "A020",
+      "to": "A024",
+      "amountCents": 138000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0102",
+      "minute": 125.4,
+      "from": "A002",
+      "to": "A009",
+      "amountCents": 34631,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0103",
+      "minute": 126.87,
+      "from": "A012",
+      "to": "A013",
+      "amountCents": 141417,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0104",
+      "minute": 127.51,
+      "from": "A013",
+      "to": "A003",
+      "amountCents": 72256,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0105",
+      "minute": 127.7,
+      "from": "A004",
+      "to": "A011",
+      "amountCents": 24449,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0106",
+      "minute": 127.93,
+      "from": "A002",
+      "to": "A011",
+      "amountCents": 4787,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0107",
+      "minute": 128.25,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 104369,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0108",
+      "minute": 128.64,
+      "from": "A013",
+      "to": "A003",
+      "amountCents": 40699,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0109",
+      "minute": 128.87,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 80134,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0110",
+      "minute": 129.33,
+      "from": "A006",
+      "to": "A009",
+      "amountCents": 13281,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0111",
+      "minute": 129.58,
+      "from": "A004",
+      "to": "A009",
+      "amountCents": 37377,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0112",
+      "minute": 130.88,
+      "from": "A004",
+      "to": "A011",
+      "amountCents": 41377,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0113",
+      "minute": 131.86,
+      "from": "A007",
+      "to": "A009",
+      "amountCents": 17426,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0114",
+      "minute": 134.38,
+      "from": "A005",
+      "to": "A012",
+      "amountCents": 2448,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0115",
+      "minute": 136.35,
+      "from": "A009",
+      "to": "A014",
+      "amountCents": 98741,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0116",
+      "minute": 137.64,
+      "from": "A015",
+      "to": "A008",
+      "amountCents": 70107,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0117",
+      "minute": 137.75,
+      "from": "A007",
+      "to": "A011",
+      "amountCents": 28709,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0118",
+      "minute": 140.8,
+      "from": "A009",
+      "to": "A014",
+      "amountCents": 52411,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0119",
+      "minute": 141,
+      "from": "A009",
+      "to": "A015",
+      "amountCents": 62237,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0120",
+      "minute": 142.28,
+      "from": "A003",
+      "to": "A011",
+      "amountCents": 11954,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0121",
+      "minute": 142.68,
+      "from": "A003",
+      "to": "A011",
+      "amountCents": 67102,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0122",
+      "minute": 145,
+      "from": "A014",
+      "to": "A015",
+      "amountCents": 840000,
+      "description": "Liquidación sintética entre empresas"
+    },
+    {
+      "id": "TX0123",
+      "minute": 145.2,
+      "from": "A002",
+      "to": "A011",
+      "amountCents": 45499,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0124",
+      "minute": 146.24,
+      "from": "A006",
+      "to": "A012",
+      "amountCents": 9322,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0125",
+      "minute": 146.51,
+      "from": "A014",
+      "to": "A002",
+      "amountCents": 37053,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0126",
+      "minute": 147,
+      "from": "A005",
+      "to": "A009",
+      "amountCents": 17999,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0127",
+      "minute": 147.46,
+      "from": "A005",
+      "to": "A009",
+      "amountCents": 57320,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0128",
+      "minute": 150,
+      "from": "A024",
+      "to": "A017",
+      "amountCents": 137000,
+      "description": "Transferencia sintética"
+    },
+    {
+      "id": "TX0129",
+      "minute": 152,
+      "from": "A007",
+      "to": "A012",
+      "amountCents": 31161,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0130",
+      "minute": 153.22,
+      "from": "A002",
+      "to": "A011",
+      "amountCents": 54466,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0131",
+      "minute": 153.49,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 27970,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0132",
+      "minute": 154.57,
+      "from": "A008",
+      "to": "A011",
+      "amountCents": 57880,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0133",
+      "minute": 157.85,
+      "from": "A003",
+      "to": "A009",
+      "amountCents": 6823,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0134",
+      "minute": 159.09,
+      "from": "A008",
+      "to": "A009",
+      "amountCents": 52996,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0135",
+      "minute": 160.22,
+      "from": "A004",
+      "to": "A009",
+      "amountCents": 45858,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0136",
+      "minute": 163.19,
+      "from": "A011",
+      "to": "A013",
+      "amountCents": 18655,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0137",
+      "minute": 163.75,
+      "from": "A003",
+      "to": "A012",
+      "amountCents": 46747,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0138",
+      "minute": 163.77,
+      "from": "A013",
+      "to": "A002",
+      "amountCents": 80946,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0139",
+      "minute": 164.98,
+      "from": "A013",
+      "to": "A007",
+      "amountCents": 73880,
+      "description": "Abono sintético de empresa"
+    },
+    {
+      "id": "TX0140",
+      "minute": 166.68,
+      "from": "A002",
+      "to": "A009",
+      "amountCents": 63602,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0141",
+      "minute": 168.32,
+      "from": "A003",
+      "to": "A011",
+      "amountCents": 28693,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0142",
+      "minute": 170.85,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 32476,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0143",
+      "minute": 172.82,
+      "from": "A012",
+      "to": "A015",
+      "amountCents": 175984,
+      "description": "Pago sintético a proveedor"
+    },
+    {
+      "id": "TX0144",
+      "minute": 173,
+      "from": "A015",
+      "to": "A013",
+      "amountCents": 570000,
+      "description": "Liquidación sintética entre empresas"
+    },
+    {
+      "id": "TX0145",
+      "minute": 173.87,
+      "from": "A008",
+      "to": "A009",
+      "amountCents": 61559,
+      "description": "Compra sintética de cliente"
+    },
+    {
+      "id": "TX0146",
+      "minute": 175.36,
+      "from": "A011",
+      "to": "A014",
+      "amountCents": 133155,
+      "description": "Pago sintético a proveedor"
+    }
+  ],
+  "truth": {
+    "TX0001": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0002": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0003": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0004": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0005": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0006": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0007": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0008": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-FAST"
+    },
+    "TX0009": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0010": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-FAST"
+    },
+    "TX0011": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0012": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0013": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-FAST"
+    },
+    "TX0014": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0015": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0016": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0017": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0018": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0019": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0020": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0021": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0022": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0023": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0024": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0025": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0026": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0027": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0028": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0029": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0030": {
+      "label": "pattern",
+      "episodeId": "EP-FLOW"
+    },
+    "TX0031": {
+      "label": "pattern",
+      "episodeId": "EP-FLOW"
+    },
+    "TX0032": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0033": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0034": {
+      "label": "pattern",
+      "episodeId": "EP-FLOW"
+    },
+    "TX0035": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0036": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0037": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0038": {
+      "label": "pattern",
+      "episodeId": "EP-FLOW"
+    },
+    "TX0039": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0040": {
+      "label": "pattern",
+      "episodeId": "EP-FLOW"
+    },
+    "TX0041": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0042": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0043": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0044": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0045": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0046": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0047": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0048": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0049": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0050": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0051": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0052": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0053": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0054": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0055": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0056": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0057": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0058": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0059": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0060": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0061": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0062": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0063": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0064": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0065": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0066": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-LARGE"
+    },
+    "TX0067": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0068": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-LARGE"
+    },
+    "TX0069": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0070": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-LARGE"
+    },
+    "TX0071": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0072": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-LARGE"
+    },
+    "TX0073": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0074": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0075": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0076": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0077": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0078": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0079": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0080": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0081": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0082": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0083": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0084": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-SLOW"
+    },
+    "TX0085": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0086": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0087": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0088": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0089": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0090": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0091": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0092": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0093": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0094": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0095": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0096": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0097": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0098": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0099": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0100": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0101": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-SLOW"
+    },
+    "TX0102": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0103": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0104": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0105": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0106": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0107": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0108": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0109": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0110": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0111": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0112": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0113": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0114": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0115": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0116": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0117": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0118": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0119": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0120": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0121": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0122": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0123": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0124": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0125": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0126": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0127": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0128": {
+      "label": "pattern",
+      "episodeId": "EP-CYCLE-SLOW"
+    },
+    "TX0129": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0130": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0131": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0132": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0133": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0134": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0135": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0136": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0137": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0138": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0139": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0140": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0141": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0142": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0143": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0144": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0145": {
+      "label": "regular",
+      "episodeId": null
+    },
+    "TX0146": {
+      "label": "regular",
+      "episodeId": null
+    }
+  },
+  "episodes": [
+    {
+      "id": "EP-CYCLE-FAST",
+      "title": "Ciclo breve de tres cuentas",
+      "description": "Tres transferencias siguen un orden cronológico y vuelven a la cuenta de origen en 4 minutos.",
+      "transactionIds": [
+        "TX0008",
+        "TX0010",
+        "TX0013"
+      ]
+    },
+    {
+      "id": "EP-FLOW",
+      "title": "Concentración y dispersión",
+      "description": "Tres cuentas aportan fondos a una cuenta y esta realiza dos salidas posteriores dentro de una ventana breve.",
+      "transactionIds": [
+        "TX0030",
+        "TX0031",
+        "TX0034",
+        "TX0038",
+        "TX0040"
+      ]
+    },
+    {
+      "id": "EP-CYCLE-LARGE",
+      "title": "Ciclo de cuatro cuentas",
+      "description": "Cuatro transferencias de importe alto regresan a su origen en 12 minutos.",
+      "transactionIds": [
+        "TX0066",
+        "TX0068",
+        "TX0070",
+        "TX0072"
+      ]
+    },
+    {
+      "id": "EP-CYCLE-SLOW",
+      "title": "Ciclo fuera de la ventana inicial",
+      "description": "Tres transferencias vuelven a su origen en 50 minutos; la ventana predeterminada de 20 minutos no las reúne.",
+      "transactionIds": [
+        "TX0084",
+        "TX0101",
+        "TX0128"
+      ]
+    }
+  ]
+}

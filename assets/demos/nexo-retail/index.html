@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de portafolio de Eon Labs: reporting comercial reproducible con datos sintéticos, controles de calidad y trazabilidad.">
+  <title>Nexo Retail · Reporting comercial · Eon Labs</title>
+  <base href="/assets/demos/nexo-retail/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232d50d9'/%3E%3Cpath d='M10 28V12h5l10 16V12h5v16h-5L15 12v16z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="app.css">
+  <script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<aside class="sidebar">
+  <a class="brand" href="#resumen" aria-label="Nexo Retail, resumen"><span class="brand-mark">N</span><span>Nexo<span class="brand-light">Retail</span></span></a>
+  <p class="workspace-label">OPERACIONES COMERCIALES</p>
+  <nav aria-label="Vistas del reporte">
+    <button class="nav-button active" data-view="resumen" aria-current="page"><span class="nav-icon" aria-hidden="true">▤</span>Resumen comercial</button>
+    <button class="nav-button" data-view="calidad"><span class="nav-icon" aria-hidden="true">◇</span>Calidad del dato <span class="nav-count" id="issue-count"></span></button>
+    <button class="nav-button" data-view="movimientos"><span class="nav-icon" aria-hidden="true">≡</span>Movimientos</button>
+  </nav>
+  <div class="nav-divider"></div>
+  <button class="nav-button" data-view="caso"><span class="nav-icon" aria-hidden="true">↗</span>Cómo se construyó</button>
+  <div class="sidebar-bottom"><div class="demo-label"><span></span>CASO DEMOSTRATIVO</div><p>Empresa y datos ficticios.<br>Proceso ejecutable y verificable.</p><a href="/casos/reporting-manual" class="portfolio-link">Aleko / Eon Labs ↗</a></div>
+</aside>
+<div class="shell">
+  <header class="topbar"><span>Espacio de análisis <span class="top-separator">/</span> <strong>Reporting comercial</strong></span><span class="top-badge">Datos sintéticos</span></header>
+  <main id="main" tabindex="-1">
+    <div class="page-heading"><div><p class="eyebrow">NEXO RETAIL / AGOSTO — OCTUBRE 2026</p><h1 id="page-title">Reporte comercial</h1><p id="page-description">Nueve archivos de ventas, una lectura común del negocio.</p></div><a class="button primary" href="downloads/reporte-nexo-retail.xlsx" download>Descargar Excel <span aria-hidden="true">↓</span></a></div>
+    <div class="notice"><span class="notice-dot"></span><p><strong>Reporte provisional.</strong> <span id="provisional-note"></span> Los resultados muestran solo movimientos aceptados.</p><button data-view="calidad">Revisar pendientes <span aria-hidden="true">↗</span></button></div>
+    <section id="filters" class="filters" aria-label="Filtros del reporte"><div class="filter"><label for="month">Periodo</label><select id="month"><option value="all">Agosto – octubre 2026</option><option value="2026-08">Agosto 2026</option><option value="2026-09">Septiembre 2026</option><option value="2026-10">Octubre 2026</option></select></div><div class="filter"><label for="store">Sucursal</label><select id="store"><option value="all">Todas las sucursales</option><option>Centro</option><option>Norte</option><option>Costa</option></select></div><div class="filter"><label for="category">Categoría</label><select id="category"><option value="all">Todas las categorías</option><option>Tecnología</option><option>Hogar</option><option>Accesorios</option></select></div><button id="reset" class="reset">Restablecer filtros</button><span class="currency-note">USD · sin impuestos</span></section>
+    <section id="view-resumen" class="view">
+      <div class="kpis" id="kpis" aria-live="polite"></div>
+      <div class="charts-grid"><article class="panel trend-panel"><div class="panel-heading"><div><h2>Ventas y margen bruto</h2><p id="trend-caption">Evolución mensual · USD</p></div><div class="legend"><span><i class="legend-blue"></i>Ventas netas</span><span><i class="legend-pale"></i>Margen bruto</span></div></div><div id="trend" class="trend"></div></article><article class="panel margin-panel"><div class="panel-heading"><div><h2>Margen por sucursal</h2><p>Margen bruto / ventas netas</p></div></div><div id="store-margins"></div><p class="chart-footnote">El porcentaje se calcula sobre los totales. No es un promedio de porcentajes.</p></article></div>
+      <div class="insight" id="insight"></div>
+      <article class="panel branch-panel"><div class="panel-heading"><div><h2>Detalle por sucursal</h2><p id="selection-label"></p></div><button id="export-summary" class="text-button">Exportar vista CSV ↓</button></div><div class="table-scroll"><table><thead><tr><th>Sucursal</th><th>Ventas netas</th><th>Devoluciones</th><th>Coste de producto</th><th>Margen bruto</th><th>Margen %</th></tr></thead><tbody id="branch-rows"></tbody><tfoot id="branch-total"></tfoot></table></div></article>
+      <p class="definition">Ventas netas = ventas después de descuentos − devoluciones. Margen bruto = ventas netas − coste de producto. No incluye alquileres, nómina, impuestos ni otros gastos.</p>
+    </section>
+    <section id="view-calidad" class="view" hidden>
+      <div class="quality-heading"><h2>Cada fila tiene un destino</h2><p>Controles de la entrega completa. Los filtros comerciales no cambian esta vista.</p></div>
+      <div id="quality-flow" class="quality-flow"></div>
+      <div class="charts-grid quality-grid"><article class="panel"><div class="panel-heading"><div><h2>Pendientes de revisión</h2><p>Registros excluidos hasta aclarar su contenido</p></div></div><div id="reason-list"></div></article><article class="panel"><div class="panel-heading"><div><h2>Conciliación de importes</h2><p>Solo USD · céntimos exactos</p></div></div><dl id="bridge" class="bridge"></dl></article></div>
+      <article class="panel"><div class="panel-heading"><div><h2>Archivos recibidos</h2><p>La ejecución se detiene si falta un archivo declarado.</p></div><a class="text-button" href="downloads/datos-y-codigo.zip" download>Descargar fuentes y código ↓</a></div><div class="table-scroll"><table><thead><tr><th>Archivo</th><th>Sucursal</th><th>Mes</th><th>Filas</th><th>Huella SHA-256</th></tr></thead><tbody id="source-rows"></tbody></table></div></article>
+      <article class="panel"><div class="panel-heading"><div><h2>Registro de incidencias</h2><p>Incluye duplicados, anulaciones y pendientes.</p></div><label class="sr-only" for="issue-filter">Filtrar incidencias</label><select id="issue-filter"><option value="quarantine">Pendientes de revisión</option><option value="duplicate">Duplicados exactos</option><option value="cancelled">Anulados</option><option value="all">Todos</option></select></div><div class="table-scroll"><table><thead><tr><th>Movimiento</th><th>Motivo</th><th>Archivo</th><th>Fila</th></tr></thead><tbody id="issue-rows"></tbody></table></div><div class="pagination"><span id="issue-page-info"></span><button id="issue-prev">Anterior</button><button id="issue-next">Siguiente</button></div></article>
+    </section>
+    <section id="view-movimientos" class="view" hidden><article class="panel"><div class="panel-heading"><div><h2>Movimientos aceptados</h2><p>Filtra y busca una referencia para rastrear una cifra.</p></div><button class="text-button" id="export-detail">Exportar movimientos CSV ↓</button></div><div class="search-row"><label for="search">Buscar por ID, SKU o producto</label><input id="search" type="search" placeholder="Ej. T02 o Monitor" autocomplete="off"><span id="detail-count" role="status"></span></div><div class="table-scroll"><table><thead><tr><th>Fecha / referencia</th><th>Sucursal</th><th>Producto</th><th>Tipo</th><th>Ventas netas</th><th>Margen bruto</th><th>Origen</th></tr></thead><tbody id="detail-rows"></tbody></table></div><div class="pagination"><span id="page-info"></span><button id="prev">Anterior</button><button id="next">Siguiente</button></div></article></section>
+    <section id="view-caso" class="view" hidden>
+      <article class="case-intro"><p class="eyebrow">CASO 01 / REPORTING MANUAL</p><h2>Del archivo de cada tienda<br>a un reporte que se puede explicar.</h2><p>Nexo Retail es una cadena ficticia de tres tiendas. Su responsable comercial consolida exportaciones de caja para revisar ventas, descuentos y margen. El ejercicio reproduce ese trabajo y construye una alternativa comprobable.</p></article>
+      <div class="case-grid"><article class="panel case-block"><span class="step">01 / DIAGNÓSTICO</span><h3>El problema empieza antes del gráfico</h3><p>Las tiendas usan columnas, fechas y separadores distintos. Una exportación repetida infla el total; una devolución sin referencia puede reducir ventas sin justificación.</p><p>La pregunta: ¿qué sucursal aumenta ventas a costa del margen y qué hay que revisar antes del cierre?</p></article><article class="panel case-block"><span class="step">02 / CRITERIO DE DATOS</span><h3>Acordar qué significa cada cifra</h3><p>Un movimiento contiene un producto. La clave es sucursal + ID. Todos los importes aceptados son USD sin impuestos. Las devoluciones completas revierten venta y coste en su fecha.</p><p>Un conflicto se aparta. Un duplicado exacto se elimina. El origen siempre se conserva.</p></article><article class="panel case-block"><span class="step">03 / IMPLEMENTACIÓN</span><h3>Un proceso repetible</h3><ol><li>Verificar la entrega y sus columnas.</li><li>Normalizar fechas, categorías e importes.</li><li>Aplicar reglas y separar incidencias.</li><li>Conciliar filas e importes en céntimos.</li><li>Generar CSV, dashboard y Excel.</li></ol><p>El procesamiento se ejecuta localmente. Esta demo consulta el último resultado generado; no se conecta a cajas reales.</p></article><article class="panel case-block"><span class="step">04 / VALIDACIÓN</span><h3>Resultados contrastados</h3><p id="case-validation"></p><p>El generador conserva controles independientes de ventas y costes. Las pruebas comprueban duplicados, devoluciones, conflictos, límites de mes, importes y repetición sin cambios.</p><p>Un reporte con incidencias sigue siendo provisional.</p></article></div>
+      <article class="panel handover"><h3>Qué queda entregado</h3><div><p>Datos originales y catálogo, proceso Python, pruebas, salidas auditables, Excel con fórmulas, dashboard y documentación para repetir el ejercicio.</p><a class="button primary" href="downloads/datos-y-codigo.zip" download>Descargar el caso completo ↓</a></div><p class="small">El coste es fijo por SKU en este escenario. No se modelan inventario, cobros, devoluciones parciales ni un ERP real. No se atribuyen ahorros de tiempo o resultados comerciales a un cliente.</p></article>
+    </section>
+    <footer class="footer"><span>Diseñado y construido por Aleko / Eon Labs</span><span id="run-label"></span></footer>
+    <noscript><p>Activa JavaScript para filtrar el dashboard. Puedes descargar el Excel y el paquete del caso desde los enlaces de esta página.</p></noscript>
+  </main>
+</div>
+</body></html>

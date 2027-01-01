@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "supplier": "Órbita Distribución",
+  "results": [
+    {
+      "offerId": "OR-023",
+      "manufacturerRef": "FAR-023",
+      "description": "Línea profesional / Sobre acolchado · 18 × 26 cm",
+      "pricing": {
+        "amount": "7.26",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-024",
+      "manufacturerRef": "FAR-024",
+      "description": "Línea profesional / Etiqueta adhesiva · 100 × 150 mm",
+      "pricing": {
+        "amount": "43.68",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "rollo"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-021",
+      "manufacturerRef": "FAR-021",
+      "description": "Línea profesional / Caja de cartón · 30 × 20 × 20 cm",
+      "pricing": {
+        "amount": "17.17",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "out_of_stock"
+    },
+    {
+      "offerId": "OR-022",
+      "manufacturerRef": "FAR-022",
+      "description": "Línea profesional / Caja de cartón · 40 × 30 × 30 cm",
+      "pricing": {
+        "amount": "11.88",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-PACK",
+      "manufacturerRef": "FAR-001",
+      "description": "Línea profesional / Papel A4 80 g · 500 hojas",
+      "pricing": {
+        "amount": "25.97",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "",
+        "unit": "resma"
+      },
+      "availability": "available"
+    }
+  ],
+  "pagination": {
+    "total": 25,
+    "next": null
+  }
+}

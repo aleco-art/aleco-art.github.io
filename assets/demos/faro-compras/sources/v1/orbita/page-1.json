@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "supplier": "Órbita Distribución",
+  "results": [
+    {
+      "offerId": "OR-001",
+      "manufacturerRef": "FAR-001",
+      "description": "Línea profesional / Papel A4 80 g · 500 hojas",
+      "pricing": {
+        "amount": "25.97",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "resma"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-002",
+      "manufacturerRef": "FAR-002",
+      "description": "Línea profesional / Papel A3 80 g · 500 hojas",
+      "pricing": {
+        "amount": "52.92",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "resma"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-003",
+      "manufacturerRef": "FAR-003",
+      "description": "Línea profesional / Cuaderno A5 · 80 hojas",
+      "pricing": {
+        "amount": "31.02",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-004",
+      "manufacturerRef": "FAR-004",
+      "description": "Línea profesional / Bolígrafo azul · 1 mm",
+      "pricing": {
+        "amount": "2.52",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-005",
+      "manufacturerRef": "FAR-005",
+      "description": "Línea profesional / Bolígrafo negro · 1 mm",
+      "pricing": {
+        "amount": "5.72",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "out_of_stock"
+    },
+    {
+      "offerId": "OR-006",
+      "manufacturerRef": "FAR-006",
+      "description": "Línea profesional / Marcador permanente negro",
+      "pricing": {
+        "amount": "16.84",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-007",
+      "manufacturerRef": "FAR-007",
+      "description": "Línea profesional / Carpeta A4 con elástico",
+      "pricing": {
+        "amount": "10.17",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-008",
+      "manufacturerRef": "FAR-008",
+      "description": "Línea profesional / Sobre kraft C4",
+      "pricing": {
+        "amount": "4.30",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-009",
+      "manufacturerRef": "FAR-009",
+      "description": "Línea profesional / Notas adhesivas · 100 hojas",
+      "pricing": {
+        "amount": "13.99",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "12",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    },
+    {
+      "offerId": "OR-010",
+      "manufacturerRef": "FAR-010",
+      "description": "Línea profesional / Grapadora · 20 hojas",
+      "pricing": {
+        "amount": "35.10",
+        "currency": "USD",
+        "taxBasis": "exclusive"
+      },
+      "pack": {
+        "quantity": "5",
+        "unit": "unidad"
+      },
+      "availability": "available"
+    }
+  ],
+  "pagination": {
+    "total": 27,
+    "next": "page-2.json"
+  }
+}
