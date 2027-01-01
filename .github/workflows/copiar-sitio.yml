@@ -1,0 +1,42 @@
+name: Publicar copia del sitio
+
+# Copia https://aleko-eonlabs.vercel.app a https://aleco-art.github.io
+# Para actualizarla: pestaña Actions > Publicar copia del sitio > Run workflow
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: copiar-sitio
+
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar el sitio
+        run: python3 .github/scripts/copiar_sitio.py .
+      - name: Guardar los cambios
+        id: guardar
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Actualizar copia del sitio"
+          git push
+          echo "cambios=si" >> "$GITHUB_OUTPUT"
+      - name: Pedir la publicación en GitHub Pages
+        if: steps.guardar.outputs.cambios == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Activa Pages en Settings > Pages (rama main, carpeta raíz)"
